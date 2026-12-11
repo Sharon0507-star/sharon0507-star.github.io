@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sharon’s portfolio in accounting, finance, investment research, and data analysis.">
+  <title>Sharon | Accounting &amp; Finance</title>
+  <style>
+  :root{
+    --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
+    --accent:#1f4e79; --accent-soft:#e8f0f8; --tag:#eef1f4;
+  }
+  *{box-sizing:border-box}
+  html{color-scheme:light;scroll-padding-top:68px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .skip-link{position:absolute;left:16px;top:8px;padding:6px 12px;
+    transform:translateY(-160%);z-index:10;background:var(--bg)}
+  .skip-link:focus{transform:none}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .course-banner{background:#fff4d6;color:#5c4400;text-align:center;font-size:13px;padding:6px 16px}
+  nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 16px;max-width:1040px;margin:0 auto}
+  nav .brand{font-weight:700;color:var(--text);white-space:nowrap;margin-right:auto}
+  nav a{white-space:nowrap;font-size:15px}
+  .layout{max-width:1040px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:240px 1fr;gap:48px}
+  aside{position:sticky;top:76px;align-self:start}
+  .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:14px}
+  img.avatar{display:block;object-fit:cover;object-position:center 42%}
+  aside h2{margin:0;font-size:22px} aside p{margin:6px 0;color:var(--muted);font-size:14px}
+  aside ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px} aside li{margin:6px 0}
+  main section{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+  main section:last-child{border-bottom:0}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px}
+  h2.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .lead{font-size:18px;color:var(--muted);margin:0 0 16px}
+  .targets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+  .targets li{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{border:1px solid var(--accent);padding:8px 16px;border-radius:6px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:var(--bg)}
+  .item{margin-bottom:22px} .item:last-child{margin-bottom:0}
+  .item-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+  .item h3{margin:0;font-size:17px} .when{color:var(--muted);font-size:14px}
+  .item .role{color:var(--muted);font-size:15px;margin:2px 0 6px}
+  .item ul{margin:6px 0 0;padding-left:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0 0 10px;font-size:15px}
+  .card ul{margin:0 0 14px;padding-left:20px;font-size:15px}
+  .item li + li,.card li + li{margin-top:4px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .tags span{background:var(--tag);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--muted)}
+  .card .links{margin-top:auto;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+  .skills{display:grid;grid-template-columns:140px 1fr;gap:6px 16px;margin:0}
+  .skills dt{font-weight:600} .skills dd{margin:0}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr;gap:24px;padding-top:24px}
+    aside{position:static;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .avatar{width:80px;height:80px;font-size:28px;margin:0}
+    aside ul{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px} aside li{margin:0}
+    h1{font-size:28px}
+    .skills{grid-template-columns:1fr} .skills dd{margin-bottom:8px}
+  }
+</style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="course-banner">ACCT 3112 · Accounting Data Management and Analytics</div>
+
+  <nav aria-label="Primary">
+    <div class="wrap">
+      <a class="brand" href="#top">Sharon</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <aside aria-label="Profile">
+      <img class="avatar" src="profile-photo.jpg" alt="Portrait of Sharon" width="120" height="120" decoding="async">
+      <div>
+        <h2>Sharon</h2>
+        <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, expected 2028</p>
+      </div>
+      <ul>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="https://github.com/Sharon0507-star">GitHub</a></li>
+      </ul>
+    </aside>
+
+    <main id="main">
+      <section aria-labelledby="intro">
+        <h1 id="intro">Hi, I’m Sharon.</h1>
+        <p class="lead">I study Accounting and Finance at HKU. My experience spans wealth management, audit, investment banking, and research on tokenised real-world assets.</p>
+        <ul class="targets" aria-label="Professional interests">
+          <li>Wealth Management</li>
+          <li>Audit</li>
+          <li>Investment Research</li>
+        </ul>
+        <div class="btns">
+          <a class="btn primary" href="#experience">View Experience</a>
+          <a class="btn" href="https://github.com/Sharon0507-star">GitHub</a>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 class="sec" id="experience-title">Experience</h2>
+        <div class="item">
+          <div class="item-head">
+            <h3>China International Capital Corporation (CICC) · Wealth Management Intern</h3>
+            <span class="when">April to July 2026</span>
+          </div>
+          <ul>
+            <li>Prepared a portfolio rebalancing pitchbook for relationship managers, evaluating how to shift from high-yield bonds and cash toward actively managed equity funds.</li>
+            <li>Summarised cross-asset market movements and yield curve shifts for weekly briefings used in client portfolio reviews.</li>
+            <li>Supported fund subscriptions and redemptions by reviewing order discrepancies and coordinating settlement follow-up.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <h3>The University of Hong Kong · Research Assistant (Web3 &amp; AI)</h3>
+            <span class="when">August 2025 to May 2026</span>
+          </div>
+          <ul>
+            <li>Researched the tokenisation of physical gold as a real-world asset, including custody, regulation, and potential applications in decentralised finance.</li>
+            <li>Contributed to white papers and research reports on gold-backed assets, covering market size, investor demographics, and possible payment and collateral models.</li>
+            <li>Helped organise three academic conferences on stablecoins and real-world assets and facilitated panel discussions.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <h3>KPMG · Audit Intern (Corporates)</h3>
+            <span class="when">July to August 2025</span>
+          </div>
+          <ul>
+            <li>Supported statutory audits for two H-share listed companies through tests of controls in sales and employment processes and detailed testing of cash balances.</li>
+            <li>Checked supporting documents for sample transactions in accounts receivable, revenue, and fixed assets.</li>
+            <li>Responded to audit enquiries and documented client explanations in working papers.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="item-head">
+            <h3>Industrial Securities · Investment Banking Intern</h3>
+            <span class="when">June to August 2024</span>
+          </div>
+          <ul>
+            <li>Researched the flexible copper-clad laminate industry and summarised market size, competitors, and technologies for internal materials and pitchbooks.</li>
+            <li>Built trading-comparables models and prepared peer valuation analysis for IPO pricing discussions.</li>
+            <li>Reconciled issuer ledgers against bank statements and investigated unusual transactions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 class="sec" id="projects-title">Projects</h2>
+        <article class="card">
+          <h3>Corporate Innovation and Future Stock Returns</h3>
+          <div class="tags"><span>R</span><span>R Markdown</span><span>OLS regression</span></div>
+          <p>Our ACCT 3112 group combined patent, accounting, and stock-return data to study how R&amp;D spending relates to patent grants and how those grants relate to subsequent market-adjusted returns.</p>
+          <ul>
+            <li><strong>R&amp;D and patent output.</strong> An additional US$10 million in prior-year R&amp;D spending was associated with about 1.16 more utility patent grants in the following year.</li>
+            <li><strong>Patents and stock returns.</strong> Ten additional patent grants were associated with a 0.58 percentage-point increase in subsequent 12-month market-adjusted returns.</li>
+          </ul>
+          <div class="links">
+            <a href="https://sharon0507-star.github.io/corporate-innovation-stock-returns/">Live report</a>
+            <a href="https://github.com/Sharon0507-star/corporate-innovation-stock-returns">Code on GitHub</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 class="sec" id="skills-title">Skills</h2>
+        <dl class="skills">
+          <dt>Data &amp; coding</dt><dd>R and R Markdown (course project), VBA, Python (basic)</dd>
+          <dt>Tools</dt><dd>Microsoft Office, Capital IQ, Think-Cell</dd>
+          <dt>Languages</dt><dd>Mandarin (native), English (native), Cantonese (basic)</dd>
+        </dl>
+      </section>
+    </main>
+  </div>
+
+  <footer>Built with GitHub Pages. Last updated December 2026.</footer>
+</body>
+</html>
